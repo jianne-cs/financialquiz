@@ -1,0 +1,5 @@
+# Create .gitignore file
+echo "target/" > .gitignore
+echo "*.class" >> .gitignore
+echo ".DS_Store" >> .gitignore
+echo "*.log" >> .gitignore
